@@ -1,0 +1,26 @@
+name: Arcade scoreboard
+on:
+  schedule:
+    - cron: '27 16 * * *'
+  workflow_dispatch:
+  push:
+    paths: [arcade.py, .github/workflows/arcade.yml]
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - run: python3 -m pip install Pillow==12.3.0
+      - run: python3 arcade.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git add assets/score.gif
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh arcade scoreboard'
+          git push
