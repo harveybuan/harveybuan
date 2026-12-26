@@ -48,9 +48,9 @@ I use **Claude Code, Codex, and OpenCode** for coding, and the OpenAI and Anthro
 
 ## 🐍 Lifetime contributions
 
-![Lifetime GitHub contributions, active days and best streak since 2022, with a snake collecting weekly activity](assets/score.gif)
+![Lifetime GitHub contributions, active days and best streak since 2022, with a snake moving across a daily contribution calendar](assets/score.gif)
 
-Each row is a year. Each square is a week starting from January 1. Brighter squares mean more activity, including anonymized private contributions.
+The scores cover my GitHub history since 2022. The grid shows the past year, one day per square, including anonymized private activity.
 
 ## 🕹️ Beyond the default branch
 
