@@ -1,10 +1,6 @@
 name: Arcade scoreboard
 on:
-  schedule:
-    - cron: '27 16 * * *'
   workflow_dispatch:
-  push:
-    paths: [arcade.py, .github/workflows/arcade.yml]
 permissions:
   contents: write
 jobs:
