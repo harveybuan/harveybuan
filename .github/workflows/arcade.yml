@@ -1,6 +1,8 @@
 name: Arcade scoreboard
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "37 16 * * *"
 permissions:
   contents: write
 jobs:

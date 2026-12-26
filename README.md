@@ -1,7 +1,7 @@
 ![Harvey Buan • A rooftop cat watches the sun set over a pixel city](assets/dusk.gif)
 
 <p align="center"><strong>Hey, I’m Harvey. I’m a software engineer in Manila.</strong><br>
-I build Mac apps that turn a folder of footage into a film or a coding history into a galaxy.</p>
+I build web apps, computer vision systems, and Mac tools for editing video and exploring AI memory.</p>
 
 <p align="center"><a href="https://harveybuan.vercel.app/"><b>▶ Visit my portfolio</b></a>　 ✦ 　<a href="https://github.com/harveybuan?tab=repositories">Browse my code</a></p>
 
@@ -22,8 +22,40 @@ Explore what your coding agents remember. Fly into a project’s galaxy, pick a 
 
 </details>
 
-## 🐍 One year of contributions
+## 🎒 My loadout
 
-![Daily GitHub stats and a mint-green snake collecting squares on my contribution calendar](assets/score.gif)
+| What I build | Tools I use |
+| --- | --- |
+| Web apps & APIs | TypeScript, React, Next.js, Node.js, Payload CMS, C# / .NET |
+| Computer vision | Python, PyTorch, TensorFlow, OpenCV, YOLO, SAM 2 |
+| Desktop & graphics | Rust, Tauri, Electron, C++, OpenGL, FFmpeg |
+| Data & deployment | PostgreSQL, Couchbase, Prisma, Docker, GitHub Actions, Azure |
 
-<p align="center"><sub>Brighter squares mean more contributions. The board refreshes daily.　<a href="https://github.com/harveybuan/harveybuan/blob/main/arcade.py">See how it works</a></sub></p>
+### 🤖 AI teammates & MCP tools
+
+I use **Claude Code, Codex, and OpenCode** for coding, and the OpenAI and Anthropic SDKs to build AI features.
+
+**Built into [Cutline](https://github.com/harveybuan/Cutline)** · My local MCP server gives agents 19 tools to work on the same timeline I edit by hand. An agent can trim a clip, add a title, and export a preview. I can undo its edits.
+
+<details>
+<summary>🧰 Open my MCP toolbox</summary>
+
+- **Design & testing** · Figma for design context and Playwright for browser checks.
+- **Documentation** · Context7 for library references and Minimals Docs RAG for component examples.
+- **Data** · DBeaver PostgreSQL, Redis Insight, and Couchbase Capella for database work.
+
+</details>
+
+## 🐍 Lifetime contributions
+
+![Lifetime GitHub contributions, active days and best streak since 2022, with a snake collecting weekly activity](assets/score.gif)
+
+Each row is a year. Each square is a week starting from January 1. Brighter squares mean more activity, including anonymized private contributions.
+
+## 🕹️ Beyond the default branch
+
+![Unique authored commits across accessible branches, commits outside default branches, and recorded pushes over the past year](assets/activity.png)
+
+The middle number is part of the first. It counts commits found only outside default branches. Pushes include force pushes and exclude this profile repository. These stats overlap with GitHub’s calendar, so I keep them separate.
+
+[How the snake works](https://github.com/harveybuan/harveybuan/blob/main/arcade.py)
